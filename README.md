@@ -68,6 +68,24 @@ The dataset contains measurements extracted from digitized images of breast mass
 
 ---
 
+## Project Visualizations
+
+### Class Distribution
+
+![Class Distribution](images/class_distribution.png)
+
+### Correlation Matrix
+
+![Correlation Matrix](images/correlation_matrix.png)
+
+### ROC-AUC Comparison
+
+![ROC-AUC Comparison](images/roc_auc_comparison.png)
+
+### ROC Curve
+
+![ROC Curve](images/roc_curve.png)
+
 ## Visualizations
 
 ### Class Distribution
