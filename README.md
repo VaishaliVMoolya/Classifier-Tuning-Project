@@ -74,33 +74,23 @@ The dataset contains measurements extracted from digitized images of breast mass
 
 ![Class Distribution](images/class_distribution.png)
 
-### Correlation Matrix
-
-![Correlation Matrix](images/correlation_matrix.png)
-
-### ROC-AUC Comparison
-
-![ROC-AUC Comparison](images/roc_auc_comparison.png)
-
-### ROC Curve
-
-![ROC Curve](images/roc_curve.png)
-
-## Visualizations
-
-### Class Distribution
-
 Shows the balance between benign and malignant tumor samples.
 
 ### Correlation Matrix
+
+![Correlation Matrix](images/correlation_matrix.png)
 
 Illustrates relationships between diagnostic features and the target variable.
 
 ### ROC-AUC Comparison
 
+![ROC-AUC Comparison](images/roc_auc_comparison.png)
+
 Compares overall classification performance across all evaluated models.
 
-### ROC Curve Comparison
+### ROC Curve
+
+![ROC Curve](images/roc_curve.png)
 
 Visualizes the trade-off between True Positive Rate and False Positive Rate for each classifier.
 
